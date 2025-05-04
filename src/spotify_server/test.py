@@ -16,7 +16,7 @@ sp = spotipy.Spotify(
     auth_manager = SpotifyOAuth(
         client_id="***REMOVED***",
         client_secret="***REMOVED***",
-        redirect_uri="http://www.argumente-gegen-rechts.de:5000/callback",
+        redirect_uri="http:/http://37.120.186.189:5000/callback",
         scope="user-read-playback-state user-modify-playback-state"
 ))
 trainer = SpotifyTrainer("training_data.json", sp)
