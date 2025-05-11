@@ -13,8 +13,8 @@ sp = spotipy.Spotify(
     auth_manager = SpotifyOAuth(
         client_id="***REMOVED***",
         client_secret="***REMOVED***",
-        redirect_uri="https://spotify.argumente-gegen-rechts.de/callback",
-        # redirect_uri="http://localhost:5000/callback",
+        # redirect_uri="https://spotify.argumente-gegen-rechts.de/callback",
+        redirect_uri="http://localhost:5000/callback",
         scope="user-read-playback-state user-modify-playback-state"
 ))
 trainer = SpotifyTrainer("training_data.json", sp)
@@ -44,7 +44,7 @@ def set_playlist():
     session["user_id"] = request.form.get("user_id")
     try:
         sp.shuffle(state=True)
-        sp.start_playback(context_uri=f"spotify:playlist:{session["playlist_id"]}")  # Spielt Playlist ab
+        sp.start_playback(context_uri=f"spotify:playlist:{session['playlist_id']}")  # Spielt Playlist ab
         skip()
     # pylint: disable=W0718
     except Exception as e:
