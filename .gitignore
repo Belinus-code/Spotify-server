@@ -2,5 +2,5 @@
 dist/
 build/
 *.egg-info/
-pycache/
+__pycache__/
 *.pyc
